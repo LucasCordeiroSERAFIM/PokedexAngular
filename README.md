@@ -1,27 +1,50 @@
 # Pokedex
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.2.0.
+Aplicação web que lista os 20 primeiros Pokémon, permite buscá-los pelo nome e mostra os detalhes de cada um. Os dados vêm da [PokéAPI](https://pokeapi.co/), e as telas usam animações em CSS.
 
-## Development server
+## Imagens
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+| Lista de Pokémon | Busca por nome |
+| --- | --- |
+| ![Lista de Pokémon em cartões com nome, tipos e imagem](docs/images/lista.png) | ![Busca por "pid" mostrando Pidgey, Pidgeotto e Pidgeot](docs/images/busca.png) |
 
-## Code scaffolding
+## Funcionalidades
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Lista dos 20 primeiros Pokémon, com nome, tipos e imagem.
+- Busca pelo início do nome, atualizada enquanto você digita.
+- Página de detalhes com imagem, nome em outro idioma e estatísticas.
+- Imagem de erro quando a PokéAPI não responde.
 
-## Build
+## Tecnologias
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+- [Angular](https://angular.io/) 11
+- TypeScript 4.1
+- RxJS 6
+- SCSS
+- [PokéAPI](https://pokeapi.co/)
 
-## Running unit tests
+## Como executar
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Você precisa do [Git](https://git-scm.com/) e do [Node.js](https://nodejs.org/) 17 ou superior (testado com a versão 22.17.1), além de acesso à internet para carregar os dados.
 
-## Running end-to-end tests
+```bash
+git clone https://github.com/LucasCordeiroSERAFIM/PokedexAngular.git
+cd PokedexAngular
+npm install
+npm start
+```
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+Depois, abra <http://localhost:4200>.
 
-## Further help
+Use `npm start` em vez de `ng serve`. O Angular 11 depende de um algoritmo que o Node.js 17 e superiores bloqueiam por padrão, e os scripts do projeto já incluem a opção que resolve isso (`--openssl-legacy-provider`). Sem ela, aparece o erro `ERR_OSSL_EVP_UNSUPPORTED`.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+### Outros comandos
+
+| Comando | O que faz |
+| --- | --- |
+| `npm run build` | Gera os arquivos da aplicação em `dist/pokedex` |
+| `npm test` | Executa os testes unitários com Karma |
+
+## Demonstração online
+
+Ainda não disponível.

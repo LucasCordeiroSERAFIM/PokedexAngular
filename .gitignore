@@ -1,0 +1,43 @@
+# Dependências
+/node_modules
+
+# Saída de build
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Cache e cobertura de testes
+/.angular/cache
+/.sass-cache
+/coverage
+/connect.lock
+/libpeerconnection.log
+.nyc_output
+
+# Logs
+npm-debug.log*
+yarn-error.log
+testem.log
+
+# IDEs
+/.idea
+.project
+.classpath
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Variáveis de ambiente locais
+.env
+.env.local
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
